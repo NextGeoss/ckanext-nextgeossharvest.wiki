@@ -1,6 +1,23 @@
 Welcome to the ckanext-nextgeossharvest wiki!
 
 This wiki contains information about the way harvesters work, how to write a new harvester, contribute code to the repository etc.
+## <a name="developed"></a>Developed harvesters
+The following harvesters have been developed in the scope of NextGEOSS:
+
+- [Sentinel Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/01.-Harvesting-Sentinel-products)
+- [CMEMS Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/02.-Harvesting-CMEMS-products)
+- [GOME 2 Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/03.-Harvesting-GOME-2-products)
+- [PROBA-V Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/04.-Harvesting-PROBA-V-products)
+- [GLASS-LAI Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/05.-Harvesting-GLASS-LAI-products)
+- [Plan4All Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/06.-Harvesting-Plan4All-products)
+- [MODIS Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/07.-Harvesting-MODIS-products)
+- [GDACS Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/08.-Harvesting-GDACS-Average-Flood-products)
+- [Deimos-2 Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/09.-Harvesting-DEIMOS-2-products)
+- [EBAS-NILU Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/10.-Harvesting-EBAS-NILU-products)
+- [SIMOcean Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/11.-Harvesting-SIMOcean-products)
+- [EPOS-SAT Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/12.-Harvesting-EPOS-Sat-products)
+- [Food Security Pilot Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/13.-Harvesting-Food-Security-pilot-outputs)
+- [VITO CGS S1 Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/14.-Harvesting-VITO-CGS-S1-products)
 
 ## <a name="develop"></a>Developing new harvesters
 ### <a name="basicworkflow"></a>The basic harvester workflow
