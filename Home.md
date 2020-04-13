@@ -19,7 +19,7 @@ The following harvesters have been developed in the scope of NextGEOSS:
 - [EPOS-SAT Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/12.-Harvesting-EPOS-Sat-products)
 - [Food Security Pilot Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/13.-Harvesting-Food-Security-pilot-outputs)
 - [VITO CGS S1 Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/14.-Harvesting-VITO-CGS-S1-products)
-- [Cold Regions Pilot Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/13.-Harvesting-Food-Security-pilot-outputs)
+- [Cold Regions Pilot Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/15.-Harvesting-Cold-Regions-pilot-outputs)
 
 ## <a name="develop"></a>Developing new harvesters
 ### <a name="basicworkflow"></a>The basic harvester workflow
