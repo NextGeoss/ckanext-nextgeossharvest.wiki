@@ -21,6 +21,7 @@ The following harvesters have been developed in the scope of NextGEOSS:
 - [VITO CGS S1 Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/14.-Harvesting-VITO-CGS-S1-products)
 - [Cold Regions Pilot Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/15.-Harvesting-Cold-Regions-pilot-outputs)
 - [USGS Landsat-8 Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/16.-Harvesting-Landsat-8-products)
+- [SCENT Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/17.-Harvesting-Scent-products)
 
 ## <a name="develop"></a>Developing new harvesters
 ### <a name="basicworkflow"></a>The basic harvester workflow
