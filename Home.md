@@ -23,6 +23,7 @@ The following harvesters have been developed in the scope of NextGEOSS:
 - [USGS Landsat-8 Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/16.-Harvesting-Landsat-8-products)
 - [SCENT Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/17.-Harvesting-SCENT-products)
 - [SAEON Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/18.-Harvesting-SAEON-products)
+- [SATCEN-BETTER Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/19.-Harvesting-SATCEN-BETTER-products)
 
 ## <a name="develop"></a>Developing new harvesters
 ### <a name="basicworkflow"></a>The basic harvester workflow
