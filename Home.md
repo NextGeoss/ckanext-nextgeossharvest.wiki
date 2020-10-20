@@ -9,7 +9,7 @@ The following harvesters have been developed in the scope of NextGEOSS:
 - [CMEMS Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/02.-Harvesting-CMEMS-products)
 - [GOME 2 Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/03.-Harvesting-GOME-2-products)
 - [PROBA-V Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/04.-Harvesting-PROBA-V-products)
-- [JRC EBVs Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/05.-Harvesting-EBVs-products)
+- [JRC EBVs Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/05.-Harvesting-JRC-EBVs-products)
 - [Plan4All Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/06.-Harvesting-Plan4All-products)
 - [MODIS Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/07.-Harvesting-MODIS-products)
 - [GDACS Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/08.-Harvesting-GDACS-Average-Flood-products)
@@ -22,10 +22,10 @@ The following harvesters have been developed in the scope of NextGEOSS:
 - [Cold Regions Pilot Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/15.-Harvesting-Cold-Regions-pilot-outputs)
 - [USGS Landsat-8 Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/16.-Harvesting-Landsat-8-products)
 - [SCENT Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/17.-Harvesting-SCENT-products)
-- [NRF/SAEON Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/18.-Harvesting-SAEON-products)
+- [NRF/SAEON Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/18.-Harvesting-NRF-SAEON-products)
 - [SATCEN-BETTER Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/19.-Harvesting-SATCEN-BETTER-products)
-- [NOA Ground Segment Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/20.-NOA-Ground-Segment-Harvester)
-- [MELOA Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/21.-MELOA-Harvester)
+- [NOA Ground Segment Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/20.-Harvesting-NOA-Ground-Segment-products)
+- [MELOA Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/21.-Harvesting-MELOA-products)
 
 ## <a name="develop"></a>Developing new harvesters
 ### <a name="basicworkflow"></a>The basic harvester workflow
