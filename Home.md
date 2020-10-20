@@ -9,7 +9,7 @@ The following harvesters have been developed in the scope of NextGEOSS:
 - [CMEMS Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/02.-Harvesting-CMEMS-products)
 - [GOME 2 Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/03.-Harvesting-GOME-2-products)
 - [PROBA-V Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/04.-Harvesting-PROBA-V-products)
-- [GLASS-LAI Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/05.-Harvesting-GLASS-LAI-products)
+- [JRC EBVs Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/05.-Harvesting-GLASS-LAI-products)
 - [Plan4All Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/06.-Harvesting-Plan4All-products)
 - [MODIS Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/07.-Harvesting-MODIS-products)
 - [GDACS Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/08.-Harvesting-GDACS-Average-Flood-products)
