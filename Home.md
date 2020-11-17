@@ -26,7 +26,7 @@ The following harvesters have been developed in the scope of NextGEOSS:
 - [SATCEN-BETTER Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/19.-Harvesting-SATCEN-BETTER-products)
 - [NOA Ground Segment Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/20.-Harvesting-NOA-Ground-Segment-products)
 - [MELOA Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/21.-Harvesting-MELOA-products)
-- [NOA GeObservatory](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/22.-Harvesting-NOA-GeObservatory-products)
+- [NOA GeObservatory Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/22.-Harvesting-NOA-GeObservatory-products)
 
 ## <a name="develop"></a>Developing new harvesters
 ### <a name="basicworkflow"></a>The basic harvester workflow
