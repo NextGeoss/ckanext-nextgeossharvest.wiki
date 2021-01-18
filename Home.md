@@ -28,6 +28,7 @@ The following harvesters have been developed in the scope of NextGEOSS:
 - [MELOA Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/21.-Harvesting-MELOA-products)
 - [NOA GeObservatory Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/22.-Harvesting-NOA-GeObservatory-products)
 - [OSCAR/Surface Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/23.-Harvesting-OSCAR-Surface-products)
+- [FSSCAT Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/24.-Harvesting-FSSCAT-products)
 
 ## <a name="develop"></a>Developing new harvesters
 ### <a name="basicworkflow"></a>The basic harvester workflow
