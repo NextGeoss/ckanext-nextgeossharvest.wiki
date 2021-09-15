@@ -32,6 +32,7 @@ The following harvesters have been developed in the scope of NextGEOSS:
 - [VITO Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/25.-Harvesting-VITO-products)
 - [NOA Epidemics Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/26.-Harvesting-NOA-Epidemics-products)
 - [Landsaf Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/27.-Harvesting-Landsaf-products)
+- [Energy Data Harvester](https://github.com/NextGeoss/ckanext-nextgeossharvest/wiki/28.-Harvesting-Energy-Data-(World-Bank))
 
 ## <a name="develop"></a>Developing new harvesters
 ### <a name="basicworkflow"></a>The basic harvester workflow
